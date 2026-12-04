@@ -1,18 +1,7 @@
-## 👋 Hello, I'm Tofara
-I'm a software engineer with passion and professional experience building full-stack + AI systems. I'm based in Dubai, coming from Zimbabwe.
+Backend engineer. I build TypeScript services on PostgreSQL and AWS, and I've shipped LangGraph multi-agent systems and event-sourced architectures to production.
 
-### Languages
- - C, C++, Python, Typescript, Go
+Currently building **pgwarden**, an open-source Postgres query gateway: pooling, timeouts, cancellation and per-tenant limits.
 
-### Tools && Technologies
- - Frontend: React, NextJS(FullStack), Tailwind CSS, Framer Motion  
- - AI: Agentic architectures, Langchain, LangGraph, CrewAI
- - Backend: FastAPI, Nginx, Node, Celery, Task Queues, Async Patterns
- - DevOps/CI-CD/Cloud: Docker (Compose/Swarm), Cloudfare (Workers), Github Actions, AWS, Prometheus, Grafana
- - and many more that get the job done...
+Contributor to [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents). Trained at 42 Abu Dhabi.
 
-### Education
-- Autodidact { Self-teaching through study, practical research and experimentation }
-- Ecole 42 { Software Engineering at 42AbuDhabi. }
-- St George's College { A'levels. Mathematics, Physics, Chemistry, Accounting }
-
+Writing at [tofaramususa.com](https://tofaramususa.com).
