@@ -1,3 +1,12 @@
 I build AI agents and full-stack software, remotely, with teams around the world.
 
 Writing at [tofaramususa.com](https://tofaramususa.com).
+
+Most of my day-to-day work happens on [GitLab](https://gitlab.com/tofara.mususa):
+
+<a href="https://gitlab.com/tofara.mususa">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gitlab-contributions-dark.svg">
+    <img alt="GitLab contribution graph" src="assets/gitlab-contributions-light.svg">
+  </picture>
+</a>
