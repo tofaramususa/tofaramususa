@@ -7,6 +7,6 @@ Most of my day-to-day work happens on [GitLab](https://gitlab.com/tofara.mususa)
 <a href="https://gitlab.com/tofara.mususa">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/gitlab-contributions-dark.svg">
-    <img alt="GitLab contribution graph" src="assets/gitlab-contributions-light.svg">
+    <img width="100%" alt="GitLab contribution graph" src="assets/gitlab-contributions-light.svg">
   </picture>
 </a>
