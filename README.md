@@ -2,6 +2,8 @@ I build AI agents and full-stack software, remotely, with teams around the world
 
 Writing at [tofaramususa.com](https://tofaramususa.com).
 
+For my professional work and achievements, see [LinkedIn](https://www.linkedin.com/in/tofara-mususa/).
+
 Most of my day-to-day work happens on [GitLab](https://gitlab.com/tofara.mususa):
 
 <a href="https://gitlab.com/tofara.mususa">
